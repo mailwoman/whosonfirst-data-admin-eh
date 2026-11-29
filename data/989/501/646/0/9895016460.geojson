@@ -9,6 +9,18 @@
     "geom:bbox":"-13.64272,22.07248,-13.64272,22.07248",
     "geom:latitude":22.07248,
     "geom:longitude":-13.64272,
+    "gn:asciiname":"Dougaj",
+    "gn:country_code":"EH",
+    "gn:dem":260,
+    "gn:elevation":270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13608367,
+    "gn:latitude":22.07248,
+    "gn:longitude":-13.64272,
+    "gn:modification_date":"2026-04-08",
+    "gn:name":"Dougaj",
+    "gn:timezone":"Africa/El_Aaiun",
     "iso:country":"EH",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85681349 (Western Sahara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13608367: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13608367"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895016460,
-    "wof:lastmodified":1795735234,
+    "wof:lastmodified":1795932473,
     "wof:name":"Dougaj",
     "wof:parent_id":85681349,
     "wof:placetype":"locality",
